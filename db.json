@@ -1,0 +1,403 @@
+{
+  "users": [
+    {
+      "user_id": "38efde10-d8c0-486b-adc2-ad98edb90653",
+      "full_name": "trang",
+      "email": "trang@gmail.com",
+      "password": "tRang123!@",
+      "phone": "0123456789",
+      "role": "ADMIN"
+    },
+    {
+      "user_id": "1e005a98-e034-4faa-906b-af88d06c6b7f",
+      "full_name": "linh",
+      "email": "linda@gmail.com",
+      "password": "linDa123!@",
+      "phone": "0123456789",
+      "role": "USER"
+    }
+  ],
+  "banners": [
+    {
+      "id": "4131ad6b-536c-45b6-9a1a-4852879c6e3d",
+      "url": "https://res.cloudinary.com/dttookk0w/image/upload/v1759961263/board-title3_wg30fo.jpg",
+      "expiration_date": "2025-10-07T22:49:05.378Z",
+      "created_at": "2025-10-09T00:51:07.882Z"
+    }
+  ],
+  "bus_companies": [
+    {
+      "company_id": "4131ad6b-532c-45b6-9a2a-4852879c2e3d",
+      "img": "https://vivutoday.com/wp-content/uploads/2024/01/NX-BINH-MINH-TAI-3-e1704946573837.jpg",
+      "name": "Nhà xe Bình Minh",
+      "location": "57 Võ Liệu, P. Ghềnh Ráng, Tp Quy Nhơn, Bình Định",
+      "description": "Nhà xe Bình Minh Tải Limousine chuyên phục vụ trên tuyến đường Quy Nhơn - Bình Định đi Sài Gòn và ngược lại, hai địa điểm này cách nhau hơn 600km và phải mất tầm 11 giờ 57 phút thông qua đường Cao tốc Bắc - Nam phía Đông để đến được nơi. Hãng xe này luôn quan tâm đến việc phục vụ khách hàng một cách lịch sự, tận tâm mà còn liên tục nâng cấp các thiết bị trong xe để mang tới những trải nghiệm tuyệt vời nhất trên mỗi chặng đường.",
+      "contact_phone": "0373886549",
+      "created_at": "2025-10-09T00:51:07.882Z",
+      "updated_at": "2025-10-20T22:49:05.378Z"
+    },
+    {
+      "company_id": "4131ad6b-531c-45b1-9a1a-4852879c6e1d",
+      "img": "https://vivutoday.com/wp-content/uploads/2024/06/NX-TAI-PHAT-LMS-1.jpg",
+      "name": "Nhà xe Tài Phát Limousine",
+      "location": "344 Nguyễn Huệ, TT. Bình Dương, H. Phù Mỹ, Bình Định.",
+      "description": "Nhà xe Tài Phát Limousine chuyên cung cấp dịch vụ vận chuyển khách trên tuyến xe Sài Gòn đi Bình Định. Với dàn xe Limousine hiện đại, cam kết mang đến trải nghiệm di chuyển thoải mái, an toàn và tiện nghi cho hành khách trong mỗi chuyến đi. Thương hiệu Tài Phát Limousine mang đến trải nghiệm vượt trội với thiết kế hiện đại, sang trọng cùng dịch vụ chất lượng cao, hứa hẹn mang lại sự thoải mái và tiện nghi tối đa cho hành khách.",
+      "contact_phone": "0373456876",
+      "created_at": "2025-10-09T00:51:07.882Z",
+      "updated_at": "2025-10-20T22:49:05.378Z"
+    },
+    {
+      "company_id": "2019ad6b-531c-45b1-9a1a-4852879c6e1d",
+      "img": "https://vivutoday.com/wp-content/uploads/2024/07/NX-VINH-CHUNG-1.jpg",
+      "name": "Nhà xe Vinh Chung",
+      "location": "95 Trần Thái Tông, P. Dịch Vọng, Q. Cầu Giấy, Hà Nội",
+      "description": " Khi nhu cầu di chuyển của mọi người ngày càng tăng cao, việc lựa chọn một dịch vụ nhà xe uy tín trở nên cần thiết. Trong số rất nhiều thương hiệu vận tải hiện nay, làm thế nào để tìm ra sự lựa chọn tối ưu cho hành trình của khách hàng? Bài viết này của Vivutoday sẽ giới thiệu đến nhà xe Vinh Chung chuyên phục vụ hành khách trên tuyến xe Hà Nội đi Nghệ An và ngược lại. Với đội ngũ nhân viên phục vụ chu đáo và các tiện nghi hiện đại hướng đến mục tiêu đem đến cho khách hàng những trải nghiệm dịch vụ chất lượng nhất.",
+      "contact_phone": "0398776787",
+      "created_at": "2025-10-09T00:51:07.882Z",
+      "updated_at": "2025-10-20T22:49:05.378Z"
+    },
+    {
+      "company_id": "1001ad6b-531c-45b1-9a1a-4852879c6e1d",
+      "img": "https://vivutoday.com/wp-content/uploads/2023/07/NX-HUNG-HIEU-2.jpg",
+      "name": "Nhà xe Hùng Hiếu",
+      "location": "313 Ấp Bắc, Đạo Thạnh, Thành phố Mỹ Tho, Tiền Giang, Việt Nam",
+      "description": "Nổi bật với dịch vụ vận tải hàng đầu, chuyên tuyến xe khách Tiền Giang đi Sài Gòn, nhà xe Hùng Hiếu cam kết mang đến cho hành khách một hành trình an toàn, thuận tiện và thoải mái. Đây cũng là một trong những đơn vị vận chuyển uy tín luôn là lựa chọn lý tưởng cho những ai muốn khám phá sự nhộn nhịp của Sài Gòn hoặc trở về với không gian yên bình của Tiền Giang. Hãy để Vivutoday đồng hành cùng bạn trên mỗi chặng đường, mang đến trải nghiệm di chuyển suôn sẻ và dễ dàng nhất.",
+      "contact_phone": "0373456898",
+      "created_at": "2025-10-09T00:51:07.882Z",
+      "updated_at": "2025-10-20T22:49:05.378Z"
+    },
+    {
+      "company_id": "1003ad6b-531c-45b1-9a1a-4852879c6e1d",
+      "img": "https://vivutoday.com/wp-content/uploads/2022/12/HUY-HOANG-1.jpg",
+      "name": "Nhà xe Huy Hoàng Limousine",
+      "location": "312 Nguyễn An Ninh, Phường 9, Thành phố Vũng Tầu, Bà Rịa - Vũng Tàu",
+      "description": "Để có chuyến đi thật chất lượng thì phương tiện luôn đóng vai trò quan trọng, nhằm đáp ứng nhu cầu tốt hơn, xe khách Huy Hoàng Limousine sẵn sàng phục vụ khách trong chuyến đi từ Sài Gòn đi Vũng Tàu với dòng xe ghế Limousine cao cấp 9 chỗ. Trang bị các tiện ích hiện đại cùng thiết kế mới chắc chắn sẽ chiếm trọn trái tim của khách hàng ngay từ cái nhìn đầu tiên. Ghế ngồi có phần cải tiến hơn theo tiêu chuẩn Vip của dòng xe sang, chế độ massage, nút điều chỉnh trượt ngả để nghỉ ngơi thoải mái.",
+      "contact_phone": "0373410023",
+      "created_at": "2025-10-09T00:51:07.882Z",
+      "updated_at": "2025-10-20T22:49:05.378Z"
+    },
+    {
+      "company_id": "1002ad6b-531c-45b1-9a1a-4852879c6e1d",
+      "img": "https://vivutoday.com/wp-content/uploads/2024/01/nha-xe-binh-minh-bus-sai-gon-nha-trang.png",
+      "name": "Nhà xe Nhật Dương",
+      "location": "42 - 21 Thích Quảng Đức, P. Phước Hải, Tp. Nha Trang, Khánh Hòa",
+      "description": " Nhà xe Nhật Dương - Bình Minh Bus tự hào là lựa chọn hàng đầu cho hành trình chuyến xe Sài Gòn đi Nha Trang - Khánh Hòa, với cam kết mang đến sự an toàn và tiện nghi tối đa cho hành khách. Những chiếc xe hiện đại, được trang bị đầy đủ tiện ích, cùng đội ngũ tài xế giàu kinh nghiệm sẽ đảm bảo mỗi chuyến đi đều trở nên thoải mái và dễ chịu. Với nhiều lịch trình linh hoạt và dịch vụ khách hàng tận tâm, Nhật Dương luôn là người bạn đồng hành lý tưởng cho những ai tìm kiếm một chuyến đi suôn sẻ và đáng nhớ.",
+      "contact_phone": "0373456123",
+      "created_at": "2025-10-09T00:51:07.882Z",
+      "updated_at": "2025-10-20T22:49:05.378Z"
+    },
+    {
+      "company_id": "1004ad6b-531c-45b1-9a1a-4852879c6e1d",
+      "img": "https://vivutoday.com/wp-content/uploads/2022/12/NHA-XE-XUAN-LONG.jpg",
+      "name": "Nhà xe Xuân Long",
+      "location": "Số 76, tổ 11, P. Tân Thanh, Tp. Điện Biên Phủ, Điện Biên",
+      "description": "Xe Xuân Long là cái tên quen thuộc từ Điện Biên đi Thái Nguyên, nhận được rất nhiều đánh giá tốt của những hành khách đi xe. Do đó nhà xe đã được Ủy ban An toàn giao thông Quốc gia chứng nhận lái xe an toàn “Vô lăng vàng” năm 2018, với thành tích đạt được cùng sự tin tưởng của mọi người góp phần tạo nên thương hiệu vững mạnh. Tuyến đường này có chiều dài 541km và mất khoảng 12 -13 tiếng đồng hồ di chuyển bằng chuyên cơ mặt đất Limousine giường 20 phòng.",
+      "contact_phone": "0123456876",
+      "created_at": "2025-10-09T00:51:07.882Z",
+      "updated_at": "2025-10-20T22:49:05.378Z"
+    },
+    {
+      "company_id": "1005ad6b-531c-45b1-9a1a-4852879c6e1d",
+      "img": "https://vivutoday.com/wp-content/uploads/2023/09/nha-xe-minh-quy-tuyen-thanh-hoa-ha-noi.png",
+      "name": "Nhà xe Minh Quý Limousine",
+      "location": "1 ĐT743, An Phú, Thuận An, Bình Dương",
+      "description": " Nhà xe Minh Quý Limousine – lựa chọn hàng đầu cho hành trình chuyến xe Hà Nội đi Thanh Hóa với trải nghiệm đẳng cấp và thoải mái. Minh Quý tự hào mang đến dàn xe hiện đại gồm Limousine 22 phòng, Limousine 34 phòng và giường nằm 44 chỗ, đáp ứng mọi nhu cầu di chuyển với không gian rộng rãi, tiện nghi sang trọng. Không chỉ đầu tư vào chất lượng phương tiện, Minh Quý còn sở hữu đội ngũ nhân viên tận tâm, chuyên nghiệp, sẵn sàng hỗ trợ từng hành khách với thái độ chu đáo và nhiệt tình. Hơn cả một chuyến đi, chúng tôi cam kết mang đến sự an tâm và hài lòng trên từng chặng đường.",
+      "contact_phone": "0373412345",
+      "created_at": "2025-10-09T00:51:07.882Z",
+      "updated_at": "2025-10-20T22:49:05.378Z"
+    },
+    {
+      "company_id": "1006ad6b-531c-45b1-9a1a-4852879c6e1d",
+      "img": "https://vivutoday.com/wp-content/uploads/2024/01/nha-xe-tan-hoang-anh-chat-luong.png",
+      "name": "nhà xe Tân Hoàng Anh",
+      "location": "08 Đoàn Thị Điểm, Tp. PR - TC, Ninh Thuận",
+      "description": "Nhà xe Tân Hoàng Anh mang đến dịch vụ vận chuyển thuận tiện và thoải mái trên tuyến xe từ Sài Gòn đến Ninh Thuận. Với các phương tiện hiện đại và đội ngũ nhân viên chuyên nghiệp, hành khách sẽ có một hành trình an toàn và thư giãn, đáp ứng mọi nhu cầu di chuyển với mức giá cạnh tranh. Để thuận tiện trong việc đặt vé xe khách và tìm hiểu chi tiết về các tuyến đường cũng như lịch trình của nhà xe Tân Hoàng Anh và các hãng xe khác, hãy liên hệ với chúng tôi qua hotline 1900 0179. Đội ngũ nhân viên chuyên nghiệp của chúng tôi luôn sẵn sàng hỗ trợ và cung cấp thông tin cần thiết, đồng thời giải đáp mọi câu hỏi của bạn. Vivutoday cam kết mang đến dịch vụ đặt vé trực tuyến nhanh chóng, an toàn và tiện lợi.",
+      "contact_phone": "0373456111",
+      "created_at": "2025-10-09T00:51:07.882Z",
+      "updated_at": "2025-10-20T22:49:05.378Z"
+    },
+    {
+      "company_id": "1007ad6b-531c-45b1-9a1a-4852879c6e1d",
+      "img": "https://vivutoday.com/wp-content/uploads/2025/02/nha-xe-minh-an-express-dak-nong-di-sai-gon.jpg",
+      "name": "Nhà xe Minh An",
+      "location": "120 QL13, Phường 26, Bình Thạnh, TP HCM",
+      "description": "Nhà xe Minh An Express là lựa chọn lý tưởng cho những ai muốn di chuyển trên tuyến xe từ Sài Gòn đến Đắk Nông. Với dịch vụ chuyên nghiệp, xe được trang bị đầy đủ tiện nghi nhằm mang lại sự thoải mái tối đa cho hành khách, Thư Kỳ cam kết đem đến những hành trình an toàn, nhanh chóng và thuận tiện. Tất cả các dòng xe của Minh An Express đều được cung cấp nước suối và khăn lạnh miễn phí trên suốt chuyến đi trên tuyến xe Đắk Nông đi Sài Gòn và ngược lại. Hệ thống điều hòa duy trì nhiệt độ ổn định giúp hành khách cảm thấy thoải mái và dễ chịu bất chấp điều kiện thời tiết nắng nóng.",
+      "contact_phone": "0373456222",
+      "created_at": "2025-10-09T00:51:07.882Z",
+      "updated_at": "2025-10-20T22:49:05.378Z"
+    },
+    {
+      "company_id": "1008ad6b-531c-45b1-9a1a-4852879c6e1d",
+      "img": "https://vivutoday.com/wp-content/uploads/2023/09/NX-DANH-DANH-1-e1695276643443.jpg",
+      "name": "Nhà xe Danh Danh",
+      "location": "285 Preah Sihanouk Blvd (274), Phnom Penh, Campuchia",
+      "description": " Nhà xe Danh Danh Express Bus được biết đến là một trong các đơn vị uy tín cung cấp dịch vụ vận chuyển hành khách từ Sài Gòn đi Phnom Penh, Campuchia. Chắc có lẽ mọi người sẽ nghĩ việc di chuyển từ đất nước này đến đất nước khác bằng xe khách thì sẽ mất khá nhiều thời gian, tuy nhiên bạn chỉ ngồi trong xe với thời gian 5 giờ 38 phút, tương ứng với 239km băng qua con đường AH1 (tuyến đường bộ dài nhất của hệ thống xa lộ xuyên Á) là có thể từ Sài Gòn đi Phnôm Pênh được rồi.",
+      "contact_phone": "0373456444",
+      "created_at": "2025-10-09T00:51:07.882Z",
+      "updated_at": "2025-10-20T22:49:05.378Z"
+    },
+    {
+      "company_id": "1009ad6b-531c-45b1-9a1a-4852879c6e1d",
+      "img": "https://vivutoday.com/wp-content/uploads/2024/02/nha-xe-phuc-hai-tuyen-bao-loc-chat-luong.png",
+      "name": "Nhà xe Phúc Hải",
+      "location": "77 Xô Viết Nghệ Tĩnh, P.7, Tp. Đà Lạt, Lâm Đồng",
+      "description": "Nhà xe Phúc Hải cung cấp dịch vụ chuyên tuyến xe từ Đà Lạt đi Gia Lai, mang đến cho hành khách một lựa chọn đáng tin cậy cho hành trình này. Với cam kết về một dịch vụ an toàn, thoải mái và đúng giờ, nhà xe Phúc Hải luôn sẵn sàng phục vụ nhu cầu di chuyển giữa hai điểm địa lý này với các tiện ích nhằm đảm bảo sự hài lòng cho mọi hành khách.",
+      "contact_phone": "0373456999",
+      "created_at": "2025-10-09T00:51:07.882Z",
+      "updated_at": "2025-10-20T22:49:05.378Z"
+    }
+  ],
+  "buses": [
+    {
+      "bus_id": "712b3621-258f-4e8d-977d-a77b68ea1ae9",
+      "company_id": "4131ad6b-532c-45b6-9a2a-4852879c2e3d",
+      "license_plate": "51F-123.45",
+      "busType": "VIP",
+      "totalSeats": 20,
+      "availableSeats": 12,
+      "pricePerSeat": 250000
+    },
+    {
+      "bus_id": "3bc848e5-0ea9-48fb-8823-966d446d2518",
+      "company_id": "4131ad6b-532c-45b6-9a2a-4852879c2e3d",
+      "license_plate": "29F-123.45",
+      "busType": "STANDARD",
+      "totalSeats": 40,
+      "availableSeats": 22,
+      "pricePerSeat": 200000
+    }
+  ],
+  "stations": [
+    {
+      "station_id": "5001ad6b-536c-45b6-9a1a-4852879c6e3d",
+      "name": "Bến xe Gia Lâm",
+      "location": "Số 9 Đ. Ngô Gia Khảm, Q. Long Biên, Hà Nội ",
+      "img": "https://vivutoday.com/wp-content/uploads/2021/12/BX-GIA-LAM-6-1.jpg",
+      "description": "Bến xe Gia Lâm thuộc quận Long Biên, nằm về phía đông bắc và cách trung tâm thành phố hà Nội khoảng 1km, đây cũng là bến lâu đời cùng trải qua năm tháng với thành phố.",
+      "created_at": "2025-10-09T00:51:07.882Z",
+      "updated_at": "2025-10-20T22:49:05.378Z"
+    },
+    {
+      "station_id": "5002ad6b-536c-45b6-9a1a-4852879c6e3d",
+      "name": "Bến xe Đồng Hới",
+      "location": "Số 156 Trần Hưng Đạo, P. Hải Thịnh, Tp Đồng Hới, Quảng Bình",
+      "img": "https://vivutoday.com/wp-content/uploads/2022/10/BX-DONG-HOI.jpg",
+      "description": "Là bến xe trung tâm thành phố được xây dựng lâu đời và quen thuộc với người người dân nơi đây, bến xe Đồng Hới được thành lập với mục đích tập trung các tuyến xe trong nội thành, liên tỉnh và mang đến sự thuận tiện hơn cho việc đón trả khách, để loại bỏ và tránh việc xuất hiện các bến xe dù chưa qua kiểm định làm mất an ninh trật tự trong thành phố",
+      "created_at": "2025-10-09T00:51:07.882Z",
+      "updated_at": "2025-10-20T22:49:05.378Z"
+    },
+    {
+      "station_id": "5003ad6b-536c-45b6-9a1a-4852879c6e3d",
+      "name": "Bến xe Quy Đạt",
+      "location": "QL 12B, TT. Quy Đạt, H. Minh Hóa, Quảng Bình.",
+      "img": "https://vivutoday.com/wp-content/uploads/2022/10/BX-QUY-DAT.jpg",
+      "description": "Là một trong những bến xe tuyến huyện được xây dựng lại vào năm 2016 với tổng diện tích bến lên đến 4 ha tổng kinh phí dự kiến khoảng 15 tỷ đồng, do Sở Giao thông Vận tải Quảng Bình chịu trách nhiệm đầu tư và quản lý bởi Trung tâm dịch vụ bến xe khách Quảng Bình. Khung viên bến xe Quy Đạt được xây dựng với hai khu vực chính là tòa nhà điều hành bao gồm văn phòng bán vé, điểm nhận hàng hóa, nhà chờ xe được bố trí ghế ngồi thoải mái.",
+      "created_at": "2025-10-09T00:51:07.882Z",
+      "updated_at": "2025-10-20T22:49:05.378Z"
+    },
+    {
+      "station_id": "5004ad6b-536c-45b6-9a1a-4852879c6e3d",
+      "name": "Bến xe Ba Đồn",
+      "location": "Số 69 Hùng Vương, P. Ba Đồn, Tx Ba Đồn, H. Quảng Trạch, Quảng Bình.",
+      "img": "https://vivutoday.com/wp-content/uploads/2022/10/BX-BA-DON-P.-VE.png",
+      "description": "Là 1 trong 7 bến xe được tỉnh Quảng Bình đầu tư và nâng cấp các cơ sở hạ tầng vào năm 2016, do sở Giao Thông Vận Tải Quảng Bình chịu trách nhiệm xây dựng và sửa chữa, được quản lý điều hành bởi Trung tâm dịch vụ và quản lý bến xe khách Quảng Bình. Ngoài cung cấp dịch vụ vận chuyển khách bến xe Ba Đồn còn có chức năng nhận vận chuyển hàng hóa từ trong nội thành đi các nơi khác trên khắp cả nước và từ các thành phố khác gửi về, nên hầu như bến xe đều có nhân viên bảo vệ trực xuyên suốt để đảm bảo an ninh tại bến.",
+      "created_at": "2025-10-09T00:51:07.882Z",
+      "updated_at": "2025-10-20T22:49:05.378Z"
+    },
+    {
+      "station_id": "5005ad6b-536c-45b6-9a1a-4852879c6e3d",
+      "name": "Bến xe Cần Thơ",
+      "location": "36 Nguyễn Văn Linh, P. Hưng Lợi, Q. Ninh Kiều, Cần Thơ",
+      "img": "https://vivutoday.com/wp-content/uploads/2021/11/BX-KHACH-CAN-THO.jpg",
+      "description": "Là một trong những bến xe nằm trong Trung tâm khu đô thị phía Nam của Cần Thơ, là bến xe lớn nhất Cần Thơ với diện tích lên đến 7.000 m2, có đầy đủ các tiện ích từ phòng chờ thoáng mát, quầy bán vé sang trọng, bãi đậu xe khách, bãi giữ xe các loại rộng rãi, sạch sẽ, còn có căn tin với giá bình dân, hợp vệ sinh.",
+      "created_at": "2025-10-09T00:51:07.882Z",
+      "updated_at": "2025-10-20T22:49:05.378Z"
+    },
+    {
+      "station_id": "5006ad6b-536c-45b6-9a1a-4852879c6e3d",
+      "name": "Bến xe khách Vũng Tàu",
+      "location": "Số 192 Nam Kỳ Khởi Nghĩa, P.3, Tp.Vũng Tàu",
+      "img": "https://vivutoday.com/wp-content/uploads/2022/01/BX-TP-VUNG-TAU-2.jpg",
+      "description": "Vị trí nằm ở phía Nam của tỉnh, gần Quốc lộ 51 kết nối giao thương đi các tỉnh miền Nam và miền Tây thuận tiện. Có diện tích khoảng 2ha với nhiều hạng mục hiện đại: khu nhà chờ dành cho người đi xe, quầy bán vé được bố trí khang trang, có quạt mát, nước uống, ghế ngồi luôn được chú trọng vệ sinh sạch sẽ.",
+      "created_at": "2025-10-09T00:51:07.882Z",
+      "updated_at": "2025-10-20T22:49:05.378Z"
+    },
+    {
+      "station_id": "5007ad6b-536c-45b6-9a1a-4852879c6e3d",
+      "name": "Bến xe Bà Rịa",
+      "location": "KM65 QL. 51 KP.2, P. Phước Trung, Tp. Bà Rịa",
+      "img": "https://vivutoday.com/wp-content/uploads/2022/01/BEN-XE-KHACH-BA-RIA-1.jpg",
+      "description": "Đây là bến xe loại 4 do Công ty dịch vụ bến xe tỉnh Bà Rịa Vũng Tàu quản lý, có tổng diện tích khoảng 3.360 m2 với nhiều hạng mục công trình: nhà chờ, quầy bán vé, bố trí ghế ngồi, quạt mát, nước uống, căn tin chuyên cung cấp các loại nước uống giải khát, thức ăn nhanh đáp ứng nhu cầu của người đi xe, tài xế tại bến.",
+      "created_at": "2025-10-09T00:51:07.882Z",
+      "updated_at": "2025-10-20T22:49:05.378Z"
+    },
+    {
+      "station_id": "5008ad6b-536c-45b6-9a1a-4852879c6e3d",
+      "name": "Bến xe Long Hải",
+      "location": "Tỉnh lộ 44A, TT. Long Hải, H. Long Điền, Bà Rịa Vũng Tàu",
+      "img": "https://vivutoday.com/wp-content/uploads/2022/01/BX-LONG-DIEN-2.png",
+      "description": "Bến xe Long Hải hay còn gọi bến xe Long Điền đây là bến xe tuyến huyện nhưng có vị trí tương đối thuận lợi, là nơi luân chuyển khách, hàng hóa của các nhà xe đi bến xe Long Hải từ các tỉnh: Bến Tre, Bình Thuận, Kiên Giang, Cà Mau, Sài Gòn,… Bến xe có trang bị phòng chờ dành cho người đi xe rộng thoáng, bãi đỗ xe rộng rãi có biển chỉ dẫn chi tiết giúp thuận lợi trong việc đón trả khách.",
+      "created_at": "2025-10-09T00:51:07.882Z",
+      "updated_at": "2025-10-20T22:49:05.378Z"
+    },
+    {
+      "station_id": "5009ad6b-536c-45b6-9a1a-4852879c6e3d",
+      "name": "Bến xe Xuyên Mộc",
+      "location": "Quốc lộ 55, X. Phước Thuận, H. Xuyên Mộc, Bà Rịa Vũng Tàu.",
+      "img": "https://vivutoday.com/wp-content/uploads/2022/01/BX-XUYEN-MOC-2.jpg",
+      "description": "Khu vực quầy bán vé, có phòng chờ thoáng mát, trang bị nhà vệ sinh, bố trí điểm đón trả khách thuận tiện, nhân viên bến xe luôn nhiệt tình hướng dẫn hành khách tìm đúng xe di chuyển. Bãi đậu xe dành cho các phương tiện rộng rãi và Ban quản lý làm việc tận tâm, chu đáo, điều hành xe xuất bến đúng giờ.",
+      "created_at": "2025-10-09T00:51:07.882Z",
+      "updated_at": "2025-10-20T22:49:05.378Z"
+    },
+    {
+      "station_id": "5010ad6b-536c-45b6-9a1a-4852879c6e3d",
+      "name": "Bến xe Nước Ngầm",
+      "location": "Số 1 Ngọc Hồi, P. Hoàng Liệt, Q. Hoàng Mai, Hà Nội",
+      "img": "https://vivutoday.com/wp-content/uploads/2021/12/BX-NUOC-NGAM-3.jpg",
+      "description": "Đây là bến đã tồn tại lâu đời, trải qua thời gian cùng với lịch sử của thành phố thủ đô, có vị trí nằm về phía nam của thành phố ngay tại ngã ba điểm giao nhau của nhiều đường cao tốc để đi đến các tỉnh. Chính vì vậy, khá tiện lợi cho các hành khách đi liên tỉnh đặc biệt là di chuyển về các tỉnh phía nam. Khi mới hoạt động bến có diện tích 10.300 m2, nhưng để đáp ứng được lượng khách ngày càng tăng, đến nay bến được mở rộng với diện tích là 17.800m2 phục vụ được khoảng 800 lượt xe mỗi ngày. Do vậy, bến xe Nước Ngầm Hà Nội được hành khách đánh giá cao về sự an ninh và trật tự cùng đầy đủ các dịch vụ cho hành khách như quầy hàng ăn uống phòng điều hòa nhiệt độ.",
+      "created_at": "2025-10-09T00:51:07.882Z",
+      "updated_at": "2025-10-20T22:49:05.378Z"
+    },
+    {
+      "station_id": "5011ad6b-536c-45b6-9a1a-4852879c6e3d",
+      "name": "Bến xe Mỹ Đình",
+      "location": "20 Phạm Hùng, P. Mỹ Đình, Q. Nam Từ Liêm, Hà Nội ",
+      "img": "https://vivutoday.com/wp-content/uploads/2021/12/BX-MY-DINH-7.jpg",
+      "description": "Đây là một trong các bến xe khách nổi tiếng với quy mô lớn và hiện đại nhất tại Hà Nội và cũng là bến xe gần sân bay nội bài nhất. Sở hữu một vị trí đẹp ngay tại trung tâm thành phố trên con đường vành đai số 3 là cửa ngõ giao thông vô cùng tiện lợi để vận chuyển hành khách đi các tỉnh. Tuy chỉ mới được đưa vào hoạt động năm 2004 nhưng được xây dựng theo chuẩn bến loại 1 có sức chứa lên đến 500 lượt xe ra vào mỗi ngày, đáp ứng được cả 1000 lượt khách cả ngày và đêm.",
+      "created_at": "2025-10-09T00:51:07.882Z",
+      "updated_at": "2025-10-20T22:49:05.378Z"
+    },
+    {
+      "station_id": "5012ad6b-536c-45b6-9a1a-4852879c6e3d",
+      "name": "Bến xe Giáp Bát ",
+      "location": "Km6 Đ. Giải phóng, Q. Hoàng Mai, Hà Nội",
+      "img": "https://vivutoday.com/wp-content/uploads/2021/12/BX-GIAP-BAT-4.jpg",
+      "description": "Là một trong những bến xe lớn và cũng là bến xe phía nam Hà Nội, được đưa vào hoạt động từ năm 1989 đến nay bến đã trở thành nơi dừng chân của hàng ngàn lượt xe và hành khách trên cả nước. Nằm trên một trục đường chính của thành phố nên khá thuận tiện với người dân địa phương cũng như khách ngoài tỉnh di chuyển.",
+      "created_at": "2025-10-09T00:51:07.882Z",
+      "updated_at": "2025-10-20T22:49:05.378Z"
+    }
+  ],
+  "routes": [
+    {
+      "route_id": "6001ad6b-536c-45b6-9a1a-4852879c6e3d",
+      "departure_station_id": "5010ad6b-536c-45b6-9a1a-4852879c6e3d",
+      "arrival_station_id": "5002ad6b-536c-45b6-9a1a-4852879c6e3d",
+      "distance": "100km",
+      "duration": 3
+    },
+    {
+      "route_id": "6002ad6b-536c-45b6-9a1a-4852879c6e3d",
+      "departure_station_id": "5010ad6b-536c-45b6-9a1a-4852879c6e3d",
+      "arrival_station_id": "5003ad6b-536c-45b6-9a1a-4852879c6e3d",
+      "distance": "150km",
+      "duration": 4
+    },
+    {
+      "route_id": "6003ad6b-536c-45b6-9a1a-4852879c6e3d",
+      "departure_station_id": "5010ad6b-536c-45b6-9a1a-4852879c6e3d",
+      "arrival_station_id": "5004ad6b-536c-45b6-9a1a-4852879c6e3d",
+      "distance": "400km",
+      "duration": 10
+    }
+  ],
+  "schedules": [
+    {
+      "schedule_id": "ec90f734-81cc-4ea1-98d2-acb1c990e7ff",
+      "route_id": "6001ad6b-536c-45b6-9a1a-4852879c6e3d",
+      "bus_id": "4001ad6b-536c-45b6-9a1a-4852879c6e3d",
+      "departure_time": "5:00",
+      "arrival_time": "8:00",
+      "status": "AVAILABLE",
+      "created_at": "2025-10-09T00:51:07.882Z",
+      "updated_at": "2025-10-20T22:49:05.378Z"
+    },
+    {
+      "schedule_id": "1532eb45-3581-4e70-ad59-edeb8fa4d0e2",
+      "route_id": "6001ad6b-536c-45b6-9a1a-4852879c6e3d",
+      "bus_id": "4001ad6b-536c-45b6-9a1a-4852879c6e3d",
+      "departure_time": "10:00",
+      "arrival_time": "13:00",
+      "status": "AVAILABLE",
+      "created_at": "2025-10-09T00:51:07.882Z",
+      "updated_at": "2025-10-20T22:49:05.378Z"
+    },
+    {
+      "schedule_id": "f9a202f1-6b17-4f60-a5e5-16a3cd088eb8",
+      "route_id": "6001ad6b-536c-45b6-9a1a-4852879c6e3d",
+      "bus_id": "4001ad6b-536c-45b6-9a1a-4852879c6e3d",
+      "departure_time": "15:00",
+      "arrival_time": "18:00",
+      "status": "AVAILABLE",
+      "created_at": "2025-10-09T00:51:07.882Z",
+      "updated_at": "2025-10-20T22:49:05.378Z"
+    }
+  ],
+  "tickets": [
+    {
+      "ticket_id": "304308ea-c61b-4685-8a9d-b03e3f762f70",
+      "schedule_id": "304308ea-c61b-4685-8a9d-b03e3f762f70",
+      "user_id": "304308ea-c61b-4685-8a9d-b03e3f762f70",
+      "bus_id": "304308ea-c61b-4685-8a9d-b03e3f762f70",
+      "quantity": 1,
+      "total_price": 250000,
+      "status": "BOOKED",
+      "created_at": "2025-10-19T00:51:07.882Z"
+    },
+    {
+      "ticket_id": "12c9363f-29b9-4317-b612-c4cefafb21a6",
+      "schedule_id": "304308ea-c61b-4685-8a9d-b03e3f762f70",
+      "user_id": "304308ea-c61b-4685-8a9d-b03e3f762f70",
+      "bus_id": "304308ea-c61b-4685-8a9d-b03e3f762f70",
+      "quantity": 2,
+      "total_price": 500000,
+      "status": "BOOKED",
+      "created_at": "2025-10-19T11:51:07.882Z"
+    }
+  ],
+  "payment_providers": [
+    {
+      "provider_id": "dd34905b-a578-4aba-82e9-7f9807aa34d9",
+      "name": "ZaloPay",
+      "type": "QR",
+      "api_endpoint": "string"
+    },
+    {
+      "provider_id": "df26fe0f-23fd-4a2f-bceb-ec0087db2488",
+      "name": "VNPay",
+      "type": "QR",
+      "api_endpoint": "string"
+    }
+  ],
+  "payment": [
+    {
+      "payment_id": "b71471bb-184c-4408-adec-13803bda73dd",
+      "ticket_id": "304308ea-c61b-4685-8a9d-b03e3f762f70",
+      "user_id": "1e005a98-e034-4faa-906b-af88d06c6b7f",
+      "provider_id": "dd34905b-a578-4aba-82e9-7f9807aa34d9",
+      "method": "ONLINE",
+      "amount": 250000,
+      "status": "COMPLETED",
+      "created_at": "2025-10-12T00:51:07.882Z"
+    },
+    {
+      "payment_id": "90f40f6e-c9a2-41ea-b8d6-312bf6a23aa7",
+      "ticket_id": "12c9363f-29b9-4317-b612-c4cefafb21a6",
+      "user_id": "1e005a98-e034-4faa-906b-af88d06c6b7f",
+      "provider_id": null,
+      "method": "CASH",
+      "amount": 250000,
+      "status": "PENDING",
+      "created_at": "2025-10-12T11:51:07.882Z"
+    }
+  ],
+  "bus_review": [
+    {
+      "review_id": "bb4d7f3f-8b22-4ce7-b4d9-f32d92cd8f10",
+      "user_id": "1e005a98-e034-4faa-906b-af88d06c6b7f",
+      "bus_id": "304308ea-c61b-4685-8a9d-b03e3f762f70",
+      "rating": 4,
+      "comment": "Xe đẹp, đi nhanh, nhân viên thân thiện",
+      "created_at": "2025-10-12T15:51:07.882Z"
+    }
+  ]
+}
